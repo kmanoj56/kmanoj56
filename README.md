@@ -18,7 +18,7 @@
 - Daily task management application
 
 ## 📫 Connect with Me
-- Email: kmanoj56461@gmail.com
+- Email: kalamurimanojkumar1@gmail.com
 - LinkedIn: manoj-kumar-2728083a9
 
 ## ⚡ Fun Fact
